@@ -2,3 +2,4 @@
 * SparseDiffTools
 * multi layer svg
 * transformers
+* sequence edit -> loop
