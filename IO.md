@@ -6,3 +6,6 @@
 * missing values
 * call (single person), broadcast (people)
 * sequence editor - pluto
+
+* ref
+https://developer.apple.com/documentation/coreml/detecting_human_body_poses_in_an_image
