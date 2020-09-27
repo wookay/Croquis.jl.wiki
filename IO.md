@@ -4,4 +4,4 @@
 * transformers
 * sequence edit -> loop
 * missing values
-* call, broadcast
+* call (single person), broadcast (people)
