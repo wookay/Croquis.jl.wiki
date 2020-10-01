@@ -5,3 +5,6 @@
   - idle
   - walk
   - run
+  - stand up
+  - sit
+  - lay down
