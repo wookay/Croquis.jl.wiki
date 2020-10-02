@@ -8,6 +8,8 @@
 * sequence editor - pluto
 * retargeting
 * draggable
+* audio
+* synthesis
 
 ### ref
 - https://developer.apple.com/documentation/coreml/detecting_human_body_poses_in_an_image
